@@ -1,7 +1,9 @@
 Welcome to the** UiPathAidToolBox** wiki!
 Go to [[https://github.com/marian-platonov/UiPathAidToolBox/wiki/Page-1][page 1]].
 
-![image](https://github.com/user-attachments/assets/437c04ea-c918-4c8c-baa9-eb6da4c47e39)
+[[https://github.com/user-attachments/assets/437c04ea-c918-4c8c-baa9-eb6da4c47e39]]
+
+
 
 Org-mode supports simple tables (tables with equal number of cells in each row). To create a simple table, just separate the contents of each cell with a | character. For example,
 
