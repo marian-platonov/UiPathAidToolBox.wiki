@@ -1,7 +1,7 @@
 Welcome to the** UiPathAidToolBox** wiki!
 Go to [[https://github.com/marian-platonov/UiPathAidToolBox/wiki/Page-1][page 1]].
 
-[[https://github.com/user-attachments/assets/437c04ea-c918-4c8c-baa9-eb6da4c47e39]]
+![2024-11-08 20_21_47-Home · marian-platonov_UiPathAidToolBox Wiki](https://github.com/user-attachments/assets/d97bb927-6665-4437-860f-633524ab5407)
 
 
 
